@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wei-Ren (William) Lin | Personal Website</title>
+<style>
+  :root{
+    --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
+    --accent:#1f4e79; --accent-soft:#e8f0f8; --tag:#eef1f4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0d1117; --panel:#161b22; --text:#e6edf3; --muted:#9198a1; --line:#30363d;
+      --accent:#79b8ff; --accent-soft:#1b2a3a; --tag:#21262d; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 16px;max-width:1040px;margin:0 auto}
+  nav .brand{font-weight:700;color:var(--text);white-space:nowrap;margin-right:auto}
+  nav a{white-space:nowrap;font-size:15px}
+  .layout{max-width:1040px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:240px 1fr;gap:48px}
+  aside{position:sticky;top:76px;align-self:start}
+  .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:14px;overflow:hidden}
+  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  aside h2{margin:0;font-size:22px} aside p{margin:6px 0;color:var(--muted);font-size:14px}
+  aside ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px} aside li{margin:6px 0}
+  main section{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+  main section:last-child{border-bottom:0}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px}
+  h3.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .lead{font-size:18px;color:var(--muted);margin:0 0 16px}
+  .targets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+  .targets li{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{border:1px solid var(--accent);padding:8px 16px;border-radius:6px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:var(--bg)}
+  .item{margin-bottom:22px} .item:last-child{margin-bottom:0}
+  .item-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+  .item h4{margin:0;font-size:17px} .when{color:var(--muted);font-size:14px}
+  .item .role{color:var(--muted);font-size:15px;margin:2px 0 6px}
+  .item ul{margin:6px 0 0;padding-left:20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+  .card h4{margin:0 0 6px;font-size:17px}
+  .card p{margin:0 0 10px;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .tags span{background:var(--tag);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--muted)}
+  .card .links{margin-top:auto;font-size:14px;display:flex;gap:14px}
+  .skills{display:grid;grid-template-columns:165px 1fr;gap:8px 16px;margin:0}
+  .skills dt{font-weight:600} .skills dd{margin:0}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr;gap:24px;padding-top:24px}
+    aside{position:static;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .avatar{width:80px;height:80px;font-size:28px;margin:0}
+    aside ul{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px} aside li{margin:0}
+    h1{font-size:28px}
+    .skills{grid-template-columns:1fr} .skills dd{margin-bottom:8px}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Wei-Ren (William) Lin</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<div class="layout" id="top">
+  <!-- 1. Photo/Monogram + Short Profile Sidebar -->
+  <aside>
+    <div class="avatar" aria-hidden="true">WL</div>
+    <div>
+      <h2>Wei-Ren (William) Lin</h2>
+      <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, 2028</p>
+      <p>Cumulative GPA: 3.80 / 4.3<br>Dean's Honour List (2024–2025)</p>
+      <p>Hong Kong</p>
+    </div>
+    <ul>
+      <li><a href="LIN_WEI-REN_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+      <li><a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:u3643262@connect.hku.hk">Email</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <!-- 2 + 3. Hero Introduction and Action Buttons -->
+    <section>
+      <h1>Hi, I'm Wei-Ren (William).</h1>
+      <p class="lead">Accounting &amp; Finance double-major undergraduate at The University of Hong Kong (Class of 2028). I combine financial modeling, empirical data analytics in R and Python, and market research to evaluate investment opportunities and financial reporting quality.</p>
+      <ul class="targets">
+        <li>Investment Banking &amp; Private Equity</li>
+        <li>Equity Research &amp; Asset Management</li>
+        <li>Financial Data Analytics</li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="LIN_WEI-REN_Resume.pdf" target="_blank" rel="noopener">Download Résumé (PDF)</a>
+        <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn" href="#contact">Email Me</a>
+      </div>
+    </section>
+
+    <!-- 4. Experience (Internship locations omitted per user preference) -->
+    <section id="experience">
+      <h3 class="sec">Experience</h3>
+      <div class="item">
+        <div class="item-head">
+          <h4>H&amp;Q Asia Pacific Ltd, Private Equity Intern</h4>
+          <span class="when">June 2026 to August 2026</span>
+        </div>
+        <ul>
+          <li>Drafted due diligence call memos and constructed DCF, CapEx projection, and revenue scenario models for semiconductor and renewable energy targets to evaluate growth-stage equity opportunities through pre-IPO presentations and founder pitches.</li>
+          <li>Executed portfolio monitoring for 14 invested companies by standardizing 2026 Q2 financial reporting and preparing board authorization memos to track operational performance.</li>
+          <li>Evaluated a failed portfolio investment arising from a proxy contest through a postmortem review of legal filings, court case documents, and corporate management to trace board governance and refine risk management for future deals.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h4>Jen Ming International Co., Ltd., Business Development Intern</h4>
+          <span class="when">June 2025 to August 2025</span>
+        </div>
+        <ul>
+          <li>Developed a corporate website using HTML and a CMS platform for a semiconductor startup to expand the company's brand and showcase products, achieving 100+ monthly organic clicks after launch.</li>
+          <li>Optimized SEO strategy through keyword targeting and webpage content for search engines, increasing organic traffic by 70% and elevating Google PageSpeed Insights scores to 94.</li>
+          <li>Conducted market research analysis covering 10 companies within the Thermal Interface Material industry and crafted 2 sales quotations to provide clients with expected pricing.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Projects -->
+    <section id="projects">
+      <h3 class="sec">Projects</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Internal Control Weaknesses, Restatements, and Financial Reporting Quality</h4>
+          <div class="tags"><span>R</span><span>tidyverse</span><span>fixest</span><span>ggplot2</span><span>WRDS</span></div>
+          <p>Do SOX 404 material internal control weaknesses or financial restatements signal higher accrual-based earnings management or greater analyst forecast difficulty? Analyzed 6,196 S&amp;P 500 firm-years (FY2004–2023) across Audit Analytics, Compustat, CRSP, and I/B/E/S.</p>
+          <p><strong>Finding:</strong> Neither internal control weaknesses nor restatements show statistically significant differences in modified-Jones discretionary accruals, forecast error, or forecast dispersion once firm controls and fixed effects are included.</p>
+          <div class="links">
+            <a href="https://yourusername.github.io/internal-control-restatements-quality/" target="_blank" rel="noopener">Live report</a>
+            <a href="https://github.com/yourusername/internal-control-restatements-quality" target="_blank" rel="noopener">Code on GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <h4>Bloomberg Global Trading Challenge 2025</h4>
+          <div class="tags"><span>Bloomberg Terminal</span><span>Portfolio Management</span><span>Risk Diversification</span></div>
+          <p>Formulated and executed short-term momentum trading strategies paired with quantitative portfolio risk diversification across global equities.</p>
+          <p><strong>Finding:</strong> Achieved a 50.2% portfolio return, ranking in the Global Top 5 (Top 0.2% out of 2,695 university teams worldwide).</p>
+          <div class="links">
+            <a href="#leadership">Competition details</a>
+          </div>
+        </article>
+        <article class="card">
+          <h4>Thermal Interface Material Market &amp; Web Analytics</h4>
+          <div class="tags"><span>HTML</span><span>CMS</span><span>SEO</span><span>Market Research</span></div>
+          <p>Built and benchmarked a B2B corporate web presence for a semiconductor materials firm alongside competitive pricing research across 10 industry peers.</p>
+          <p><strong>Finding:</strong> Lifted organic search traffic by 70% (100+ monthly organic clicks) and reached a 94 Google PageSpeed Insights performance score.</p>
+          <div class="links">
+            <a href="#experience">Experience details</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Leadership & Extracurricular Activities -->
+    <section id="leadership">
+      <h3 class="sec">Leadership &amp; Activities</h3>
+      <div class="item">
+        <div class="item-head">
+          <h4>Global Top 5 Finalist, Bloomberg Global Trading Challenge 2025</h4>
+          <span class="when">October 2025 to November 2025</span>
+        </div>
+        <ul>
+          <li>Ranked Global Top 0.2% among 2,695 teams and achieved a 50.2% portfolio return.</li>
+          <li>Executed short-term momentum strategies and applied quantitative analysis of portfolio risk diversification.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h4>Student Ambassador, Microsoft Hong Kong</h4>
+          <span class="when">January 2026 to June 2026</span>
+        </div>
+        <ul>
+          <li>Organized technical workshops on Copilot AI to bridge the gap between Microsoft technologies and university students, facilitating access to exclusive learning resources for student developer communities.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h4>Mentee, HKU Business School x Deloitte Mentorship Programme 2025</h4>
+          <span class="when">January 2025 to April 2025</span>
+        </div>
+        <ul>
+          <li>Deepened expertise in accounting principles, formulated design thinking frameworks through forums and workshops, and completed corporate visits to Deloitte and Hong Kong Science and Technology Park.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Skills, Certifications & Languages -->
+    <section id="skills">
+      <h3 class="sec">Skills &amp; Certifications</h3>
+      <dl class="skills">
+        <dt>Programming &amp; Data</dt><dd>R (tidyverse, dplyr, fixest, ggplot2, quantreg, R Markdown), Python, Java, Git / GitHub</dd>
+        <dt>Finance &amp; BI Tools</dt><dd>Bloomberg Terminal, Power BI, Microsoft Office (Excel financial modeling, PowerPoint, Word)</dd>
+        <dt>Certifications</dt><dd>Bloomberg Market Concepts (BMC), Basic Test on Financial Market and Ethics, Japanese Language Proficiency Test (JLPT N2), Licensed Red Cross First Aider</dd>
+        <dt>Languages</dt><dd>Mandarin (Native), English (Fluent), Japanese (Proficient)</dd>
+      </dl>
+    </section>
+
+    <!-- 8. Contact -->
+    <section id="contact">
+      <h3 class="sec">Contact</h3>
+      <p>I am seeking internship and analyst opportunities in finance, investment banking, and data analytics. The fastest way to reach me is by email at <a href="mailto:u3643262@connect.hku.hk">u3643262@connect.hku.hk</a> or by phone at +852 46704559.</p>
+    </section>
+  </main>
+</div>
+
+<footer>Built with GitHub Pages. Last updated December 2026.</footer>
+</body>
+</html>
